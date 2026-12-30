@@ -1,0 +1,31 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build files
+[Bb]in/
+[Oo]bj/
+Debug/
+Release/
+x64/
+x86/
+
+# Visual Studio Code
+.vscode/
+
+# Logs
+*.log
+
+# Publish output
+publish/
+
+# Operating system
+Thumbs.db
+.DS_Store
+
+# Local environment variables
+.env
+.env.*
